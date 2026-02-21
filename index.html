@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dos Archive — Louie Fernandez</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="topbar" id="topbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">Dos Archive</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav" id="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home" data-theme="dark">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">
+                Hi, I'm <span class="hero-name">Louie<br>Fernandez II</span>
+            </h1>
+            <p class="hero-sub">Web Developer · Designer · Digital Artist · CAD Technician</p>
+            <div class="hero-actions">
+                <a href="projects.html" class="btn btn-primary">View My Work</a>
+                <a href="about.html" class="btn btn-outline">About Me</a>
+            </div>
+
+    </section>
+
+    <!-- About Teaser -->
+    <section class="about-teaser section" data-theme="light">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img-wrap">
+                    <img src="aboutpfp.jpg" alt="Louie Fernandez" class="about-img" onerror="this.src='https://via.placeholder.com/480x480/1a1a1a/ffffff?text=Louie'">
+                    <div class="about-img-deco"></div>
+                </div>
+                <div class="about-text">
+                    <p class="section-eyebrow">Who I Am</p>
+                    <h2 class="section-title">A Creator &amp; Builder from Camarines Norte</h2>
+                    <p>I'm Louie B. Fernandez II — a Second Year BS Information Technology student at Camarines Norte State College. I explore digital solutions through web development, UI-focused design, CAD, and digital art. This site is my archive: a living record of projects, experiments, and ideas.</p>
+                    <p>When I'm not coding, I'm out running, sketching, or shooting photos.</p>
+                    <a href="about.html" class="btn btn-primary" style="margin-top:1.5rem;display:inline-block;">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Teaser -->
+    <section class="skills-teaser section" data-theme="light">
+        <div class="container">
+            <p class="section-eyebrow text-center">What I Do</p>
+            <h2 class="section-title text-center">Core Skills</h2>
+            <div class="skills-marquee-wrap">
+                <div class="skills-marquee">
+                    <span>HTML &amp; CSS</span><span>JavaScript</span><span>Figma</span><span>AutoCAD</span><span>SketchUp</span><span>UI/UX Design</span><span>Responsive Design</span><span>Photography</span><span>3D Modeling</span><span>Digital Art</span>
+                    <span>HTML &amp; CSS</span><span>JavaScript</span><span>Figma</span><span>AutoCAD</span><span>SketchUp</span><span>UI/UX Design</span><span>Responsive Design</span><span>Photography</span><span>3D Modeling</span><span>Digital Art</span>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top:2rem;">
+                <a href="skills.html" class="btn btn-outline">See All Skills</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Teaser -->
+    <section class="projects-teaser section" data-theme="light">
+        <div class="container">
+            <p class="section-eyebrow">Selected Work</p>
+            <h2 class="section-title">Creations</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-index="0">
+                    <div class="project-img-wrap">
+                        <img src="images/1.jpg" alt="Paskil App" class="project-img" onerror="this.src='https://via.placeholder.com/600x400/1a1a1a/ffffff?text=App+Development'">
+                        <div class="project-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags"><span>Mobile</span><span>UI/UX</span></div>
+                        <h3>App Development</h3>
+                        <p>Paskil: A community-centered mobile application that allows residents to participate in local barangay events.</p>
+                    </div>
+                </div>
+                <div class="project-card" data-index="1">
+                    <div class="project-img-wrap">
+                        <img src="images/2.jpg" alt="3D Design" class="project-img" onerror="this.src='https://via.placeholder.com/600x400/1a1a1a/ffffff?text=3D+Design'">
+                        <div class="project-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags"><span>3D</span><span>AutoCAD</span></div>
+                        <h3>3D Design Commissions</h3>
+                        <p>3D Designs and Layouts for a variety of subjects. Utilized with SketchUp &amp; AutoCAD.</p>
+                    </div>
+                </div>
+                <div class="project-card" data-index="2">
+                    <div class="project-img-wrap">
+                        <img src="images/3.png" alt="Figma Prototypes" class="project-img" onerror="this.src='https://via.placeholder.com/600x400/1a1a1a/ffffff?text=Figma+Prototypes'">
+                        <div class="project-overlay">
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags"><span>Figma</span><span>Prototyping</span></div>
+                        <h3>Figma Prototypes</h3>
+                        <p>A variety of Web and Mobile Application Prototypes, from low-fidelity to high-fidelity.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top:2.5rem;">
+                <a href="projects.html" class="btn btn-primary">See All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- GitHub Activity -->
+    <section class="github-section section" data-theme="dark">
+        <div class="container">
+            <p class="section-eyebrow light">GitHub Activity</p>
+            <h2 class="section-title light">Latest Repositories</h2>
+            <div id="github-repos" class="github-grid">
+                <div class="github-loading">Loading GitHub repositories...</div>
+            </div>
+            <div class="text-center" style="margin-top:2rem;">
+                <a href="https://github.com/LouieFernandez" target="_blank" rel="noopener" class="btn btn-outline-light">View GitHub Profile →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Teaser -->
+    <section class="testimonials-teaser section" data-theme="light">
+        <div class="container">
+            <p class="section-eyebrow">What People Say</p>
+            <h2 class="section-title">Testimonials</h2>
+            <div id="testimonials-list" class="testimonials-grid">
+                <div class="testimonial-loading">Loading testimonials...</div>
+            </div>
+            <div class="text-center" style="margin-top:2rem;">
+                <a href="contact.html#testimonials" class="btn btn-outline">Leave a Testimonial</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">Dos Archive</a>
+                <p class="footer-tagline">A personal archive of all the things I build, break, and learn.</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Quick Links</h4>
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+            <div class="footer-social-col">
+                <h4>Connect</h4>
+                <div class="social-row">
+                    <a href="https://www.linkedin.com/in/LouieFernandezII/" target="_blank" rel="noopener" class="social-btn" title="LinkedIn">in</a>
+                    <a href="http://github.com/buffalouiengs" target="_blank" rel="noopener" class="social-btn" title="GitHub">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                    </a>
+                    <a href="mailto:louiefernandez@email.com" class="social-btn" title="Email">@</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Louie B. Fernandez II — Dos Archive. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Project Lightbox -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="lb-close" aria-label="Close">×</button>
+        <button class="lb-prev" aria-label="Previous">&#10094;</button>
+        <div class="lb-content">
+            <img src="" alt="" class="lb-image">
+            <div class="lb-caption"></div>
+        </div>
+        <button class="lb-next" aria-label="Next">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Dos Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <nav class="topbar" id="topbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">Dos Archive</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero" data-theme="dark">
+        <div class="container">
+            <p class="section-eyebrow light">Get in Touch</p>
+            <h1 class="page-hero-title">Let's <span>Connect</span></h1>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" data-theme="light" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+
+                <div class="contact-info">
+                    <p class="section-eyebrow">Reach Out</p>
+                    <h2 class="section-title">Send Me a Message</h2>
+                    <p>Have a project in mind or just want to say hi? Fill out the form and I'll get back to you as soon as possible.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">📍</div>
+                            <div>
+                                <strong>Location</strong>
+                                <span>Daet, Camarines Norte, Philippines</span>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">📧</div>
+                            <div>
+                                <strong>Email</strong>
+                                <span>louiefernandez@email.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">🎓</div>
+                            <div>
+                                <strong>Institution</strong>
+                                <span>Camarines Norte State College</span>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">💼</div>
+                            <div>
+                                <strong>LinkedIn</strong>
+                                <a href="https://www.linkedin.com/in/LouieFernandezII/" target="_blank" rel="noopener">LouieFernandezII</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TRANSACTION 1: Contact Form -->
+                <div class="form-card" id="contact-form-wrap">
+                    <h3>Contact Form</h3>
+                    <div id="contact-alert" class="form-alert" style="display:none;"></div>
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="c-name">Full Name <span class="req">*</span></label>
+                            <input type="text" id="c-name" name="from_name" placeholder="Your full name" autocomplete="name">
+                            <span class="field-error" id="err-name"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="c-email">Email Address <span class="req">*</span></label>
+                            <input type="email" id="c-email" name="reply_to" placeholder="your@email.com" autocomplete="email">
+                            <span class="field-error" id="err-email"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="c-subject">Subject <span class="req">*</span></label>
+                            <input type="text" id="c-subject" name="subject" placeholder="What's this about?">
+                            <span class="field-error" id="err-subject"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="c-message">Message <span class="req">*</span></label>
+                            <textarea id="c-message" name="message" rows="5" placeholder="Tell me more..."></textarea>
+                            <span class="field-error" id="err-message"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="contact-submit">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-spinner" style="display:none;">Sending...</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TRANSACTION 2: Testimonials -->
+    <section class="section testimonials-section" data-theme="light" id="testimonials">
+        <div class="container">
+            <p class="section-eyebrow text-center">Share Your Experience</p>
+            <h2 class="section-title text-center">Leave a Testimonial</h2>
+            <p class="section-desc text-center">Worked with me or have something to say? I'd love to hear it!</p>
+
+            <div class="testimonials-page-grid">
+
+                <!-- Testimonials List -->
+                <div class="testimonials-list-wrap">
+                    <h3 class="form-subheading">What People Say</h3>
+                    <div id="testimonials-display" class="testimonials-display">
+                        <p class="testimonial-loading">Loading testimonials...</p>
+                    </div>
+                </div>
+
+                <!-- Submit Testimonial -->
+                <div class="form-card" id="testimonial-form-wrap">
+                    <h3>Write a Testimonial</h3>
+                    <div id="testimonial-alert" class="form-alert" style="display:none;"></div>
+                    <form id="testimonial-form" novalidate>
+                        <div class="form-group">
+                            <label for="t-name">Your Name <span class="req">*</span></label>
+                            <input type="text" id="t-name" name="t_name" placeholder="Your name">
+                            <span class="field-error" id="err-tname"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="t-role">Your Role / Title</label>
+                            <input type="text" id="t-role" name="t_role" placeholder="e.g. Classmate, Instructor...">
+                        </div>
+                        <div class="form-group">
+                            <label>Rating <span class="req">*</span></label>
+                            <div class="star-rating" id="star-rating">
+                                <span class="star" data-val="1">★</span>
+                                <span class="star" data-val="2">★</span>
+                                <span class="star" data-val="3">★</span>
+                                <span class="star" data-val="4">★</span>
+                                <span class="star" data-val="5">★</span>
+                            </div>
+                            <input type="hidden" id="t-rating" name="t_rating" value="0">
+                            <span class="field-error" id="err-trating"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="t-message">Your Testimonial <span class="req">*</span></label>
+                            <textarea id="t-message" name="t_message" rows="4" placeholder="Share your experience..."></textarea>
+                            <span class="field-error" id="err-tmessage"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="testimonial-submit">
+                            <span class="btn-text">Submit Testimonial</span>
+                            <span class="btn-spinner" style="display:none;">Submitting...</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">Dos Archive</a>
+                <p class="footer-tagline">A personal archive of all the things I build, break, and learn.</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Quick Links</h4>
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+            <div class="footer-social-col">
+                <h4>Connect</h4>
+                <div class="social-row">
+                    <a href="https://www.linkedin.com/in/LouieFernandezII/" target="_blank" rel="noopener" class="social-btn" title="LinkedIn">in</a>
+                    <a href="https://github.com/LouieFernandez" target="_blank" rel="noopener" class="social-btn" title="GitHub">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                    </a>
+                    <a href="mailto:louiefernandez@email.com" class="social-btn" title="Email">@</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Louie B. Fernandez II — Dos Archive. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
